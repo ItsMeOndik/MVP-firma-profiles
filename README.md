@@ -21,3 +21,11 @@ Pro compile CSS:
 Pro automaticky compile CSS:
 
     npm run css:watch
+
+## Kam psát css
+
+css piš do složky src a souboru **app-inner.css**
+
+kdybys chtěl vytvořit další soubory, stačí je také importovat v src/main.css jako jsou importované ty ostatní
+
+default css nastavení najdeš ve složce src/base, v souborech **reset.css, app.css, app-layout.css**
