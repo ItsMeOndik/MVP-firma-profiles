@@ -1,0 +1,509 @@
+/*-------------
+    GENERAL
+-------------*/
+.index__title {
+    margin-bottom: 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*-------------
+    HERO
+-------------*/
+.hero {
+    padding: 48px 16px;
+    border-bottom: 1px solid var(--borderColor);
+
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+@media (max-width: 1000px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero__text {
+        text-align: center;
+    }
+
+    .hero__links {
+        justify-content: center;
+    }
+}
+
+.hero__text {
+    width: 100%;
+}
+
+.hero__text h1 {
+    margin-bottom: 16px;
+    font-size: 4.2rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.hero__text h2 {
+    margin-bottom: 24px;
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.hero__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.hero__links .btn {
+    font-size: 2rem;
+    color: var(--text-muted);
+    border-style: solid;
+}
+
+.hero__links .btn:hover {
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+.hero__img {
+    width: 100%;
+    max-width: 450px;
+
+    background: var(--gradient);
+    border-radius: 30px;
+    border: 1px solid var(--borderColor);
+}
+
+/*-------------
+    WHY US
+-------------*/
+.why-us {
+    padding: 24px 16px 32px;
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.why-us__row {
+    margin-bottom: 20px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.why-us__card {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 250px;
+    max-width: 500px;
+}
+
+.why-us__card .title {
+    margin-bottom: 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.why-us__card .icon {
+    height: 40px;
+    padding: 8px;
+
+    fill: var(--text);
+    border-radius: 50%;
+    border: 2px solid var(--primary);
+}
+
+.why-us__card p {
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.why-us__table-card .index__title {
+    margin-bottom: 20px;
+}
+
+.why-us__table {
+    overflow-x: auto;
+}
+
+.why-us__table table {
+    width: 100%;
+    padding-top: 16px;
+    border-top: 2px solid var(--borderColor);
+}
+
+.why-us__table th,
+.why-us__table td {
+    padding: 12px;
+
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.why-us__table th {
+    font-size: 1.7rem;
+    color: var(--text);
+}
+
+.why-us__table td.check {
+    color: var(--primary);
+}
+
+:root[data-theme=light] {
+    .why-us__table td.cross {
+        color: var(--alert);
+        font-weight: 700;
+    }
+    
+    .why-us__table td.check {
+        color: var(--success);
+        font-weight: 700;
+    }
+}
+
+.why-us__table td:first-child {
+    text-align: start;
+}
+
+/*-------------
+    FOR WHO
+-------------*/
+.for-who {
+    padding: 24px 16px 32px;
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.for-who__row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.for-who__card {
+    flex-grow: 1;
+    flex-basis: 0;
+
+    max-width: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.for-who__card h5 {
+    margin-bottom: 8px;
+}
+
+.for-who__card p {
+    margin-bottom: 20px;
+    
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+
+.for-who__links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (max-width: 480px) {
+    .for-who__card {
+        text-align: center;
+    }
+
+    .for-who__links {
+        flex-direction: column;
+    }
+    
+    .for-who__links .btn {
+        width: fit-content;
+    }
+}
+
+.for-who__links .btn {
+    font-size: 1.6rem;
+    color: var(--text-muted);
+    border-style: solid;
+}
+
+.for-who__links .btn:hover {
+    color: var(--text);
+    background-color: var(--bg-light);
+}
+
+/*-------------
+    FOR WHO
+-------------*/
+.how {
+    padding: 24px 16px 32px;
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.how__grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.how__card {
+    flex-grow: 1;
+    flex-basis: 0;
+
+    min-width: 225px;
+    max-width: 400px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.how__card h5 {
+    margin-bottom: 8px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.how__card h5 span {
+    font-size: 1.1em;
+    color: var(--primary);
+}
+
+.how__card p {
+    margin-bottom: 24px;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.how__card img {
+    width: 100%;
+    margin-top: auto;
+
+    border-radius: 20px;
+    border: 1px solid var(--borderColor);
+    background: var(--gradient);
+}
+
+/*-------------
+    PRICES
+-------------*/
+.prices {
+    padding: 32px 16px;
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.prices__card .index__title {
+    margin-bottom: 20px;
+}
+
+.prices__table {
+    overflow-x: auto;
+}
+
+.prices__table table {
+    width: 100%;
+    padding-top: 16px;
+    border-top: 2px solid var(--borderColor);
+}
+
+.prices__table th,
+.prices__table td {
+    height: 48px;
+    padding: 0 12px;
+    
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.prices__table th {
+    font-size: 1.8rem;
+    color: var(--text);
+}
+
+.prices__table td.recommended {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.prices__table td.recommended::after {
+    content: "doporučujeme";
+    padding: 4px 12px;
+
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text);
+
+    border-radius: 100px;
+    background-color: color-mix(in oklab, var(--primary), transparent 60%);
+    border: 1px solid var(--borderColor);
+}
+
+.prices__table td:first-child {
+    text-align: start;
+    color: var(--text);
+}
+
+.prices__table td.highlight {
+    color: var(--primary);
+}
+
+/*-------------
+    PROFILES
+-------------*/
+.profiles {
+    padding: 32px 16px;
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.profiles__card {
+    background: linear-gradient(to right, color-mix(in oklab, var(--primary), transparent 70%), var(--bg-dark));
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+
+@media (max-width: 800px) {
+    .profiles__card {
+        background: linear-gradient(to bottom, color-mix(in oklab, var(--primary), transparent 70%), var(--bg-dark));
+        flex-direction: column;
+    }
+
+    .profiles__text {
+        text-align: center;
+    }
+}
+
+.profiles__text {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.profiles__text h3 {
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+
+.profiles__links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profiles__links .btn {
+    font-size: 1.7rem;
+    color: var(--text-muted);
+    border-style: solid;
+}
+
+.profiles__links .btn:hover {
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+/*-------------
+    FAQ
+-------------*/
+.faq {
+    padding: 24px 16px 32px;
+}
+
+.faq__container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.faq__col {
+    flex-grow: 1;
+    flex-basis: 0;
+
+    min-width: 300px;
+    max-width: 600px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.faq__col h5 {
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.faq__btn {
+    padding: 12px;
+
+    background-color: var(--bg);
+    border-radius: 10px;
+    border: 1px solid var(--borderColor);
+
+    transition: background-color .2s;
+}
+
+.faq__btn:hover {
+    background-color: var(--bg-light);
+}
+
+.faq__col h6 {
+    text-align: start;
+    
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    
+    transition: color .2s;
+}
+
+.faq__btn:hover h6 {
+    color: var(--text);
+}
+
+.faq__btn.open h6 {
+    color: var(--text);
+}
+
+.faq__description {
+    display: grid;
+    grid-template-rows: 0fr;
+
+    transition: grid-template-rows .4s, margin .4s;
+}
+
+.faq__btn.open .faq__description {
+    margin-top: 12px;
+    grid-template-rows: 1fr;
+}
+
+.faq__description p {
+    text-align: start;
+    overflow: hidden;
+
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}

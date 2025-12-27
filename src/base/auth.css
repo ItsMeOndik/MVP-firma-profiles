@@ -1,0 +1,80 @@
+.auth-page {
+    min-height: 100vh;
+    padding: 120px 24px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--bg);
+}
+
+.form-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 60px;
+
+    border-radius: 30px;
+    background-color: var(--bg-light);
+    box-shadow: 0 0 20px rgba(0, 0, 0, .1);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media (max-width: 700px) {
+    .form-card {
+        max-width: none;
+        padding: 48px 24px;
+    }
+}
+
+.form-card__title {
+    margin-bottom: 24px;
+    font-size: 3.2rem;
+
+    display: flex;
+    align-items: center;
+    gap: .4em;
+}
+
+.form-card__title h3 {
+    font-size: 1em;
+}
+
+.form-card__title img {
+    height: 1.3em;
+}
+
+.form-card__links {
+    margin-bottom: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-card__links a {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.form-card__links a:hover {
+    text-decoration: underline;
+}
+
+.form-card .btn {
+    width: 75%;
+    margin: 0 auto;
+
+    font-size: 1.8rem;
+    color: var(--text-muted);
+    border-style: solid;
+}
+
+.form-card .btn:hover {
+    color: var(--text);
+    background-color: var(--bg);
+}

@@ -1,0 +1,9 @@
+.profile-addition {
+    padding: 24px 48px;
+}
+
+@media (max-width: 500px) {
+    .profile-addition {
+        padding: 24px;
+    }
+}

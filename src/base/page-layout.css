@@ -1,0 +1,231 @@
+/* =============
+    GENERAL
+============= */
+.page__nav {
+    overflow-x: auto;
+}
+
+.page__nav ul {
+    display: flex;
+}
+
+.page__nav a {
+    padding: .5em 12px;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.page__nav a:hover {
+    color: var(--text);
+}
+
+/* =============
+    HEADER
+============= */
+.pageHeader {
+    width: 100%;
+    padding: 0 24px;
+    
+    text-wrap: nowrap;
+    border-bottom: 1px solid var(--borderColor);
+    background: color-mix(in oklab, var(--bg-dark), transparent 25%);
+    backdrop-filter: blur(8px);
+    
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.pageHeader__container {
+    padding: 12px 0;
+
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.pageHeader__menu {
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.pageHeader__logo.outside-menu {
+    display: none;
+}
+
+.pageHeader__logo img {
+    height: 4.2rem;
+    padding: 6px 0;
+}
+
+
+.pageHeader__right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.pageHeader__right .link {
+    padding: .5em 12px;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.pageHeader__right .link:hover {
+    color: var(--text);
+}
+
+.pageHeader__right .btn {
+    font-size: 1.6rem;
+    color: var(--text-muted);
+    border-style: solid;
+}
+
+.pageHeader__right .btn:hover {
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+.pageHeader__theme-btn {
+    line-height: 0;
+}
+
+.pageHeader__theme-btn svg {
+    height: 36px;
+    padding: 7px;
+    
+    fill: var(--text-muted);
+    border-radius: 50%;
+    border: 2px solid var(--borderColor);
+    
+    transition: fill .2s, background-color .2s;
+}
+
+.pageHeader__theme-btn:hover svg {
+    background-color: var(--bg-light);
+}
+
+.pageHeader__theme-btn:hover .dark-theme {
+    fill: var(--primary);
+}
+
+:root[data-theme=dark] .pageHeader__theme-btn .light-theme {
+    display: none;
+}
+
+:root[data-theme=light] .pageHeader__theme-btn .dark-theme {
+    display: none;
+}
+
+.pageHeader__menu-btn {
+    line-height: 0;
+    display: none;
+}
+
+.pageHeader__menu-btn svg {
+    height: 36px;
+    padding: 6px;
+    
+    fill: var(--text-muted);
+    border-radius: 12px;
+    border: 2px solid var(--borderColor);
+    
+    transition: fill .2s, background-color .2s;
+}
+
+.pageHeader__menu-btn:hover svg {
+    background-color: var(--bg-light);
+}
+
+:root[data-theme=dark] .pageHeader__menu-btn:hover svg {
+    fill: var(--primary);
+}
+
+@media (max-width: 850px) {
+    .pageHeader__logo.outside-menu {
+        display: block;
+    }
+
+    .pageHeader__menu {
+        width: fit-content;
+        max-width: 100%;
+        padding: 24px;
+
+        background-color: var(--bg-dark);
+        border: 1px solid var(--borderColor);
+        border-radius: 16px;
+
+        flex-direction: column;
+        gap: 24px;
+
+        position: absolute;
+        top: calc(100% + 24px);
+        right: 0;
+
+        display: none;
+    }
+
+    .pageHeader__menu.open {
+        display: flex;
+    }
+
+    .pageHeader .page__nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pageHeader__right {
+        flex-direction: column;
+    }
+
+    .pageHeader__menu-btn {
+        display: block;
+    }
+}
+
+/* =============
+FOOTER
+============= */
+.footer {
+    padding: 48px 24px;
+    border-top: 1px solid var(--borderColor);
+    text-wrap: nowrap;
+}
+
+.footer__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.footer__logo {
+    height: 5rem;
+}
+
+.footer__logo p {
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.footer__rights {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-wrap: nowrap;
+}
+
+@media (max-width: 850px) {
+    .footer .page__nav {
+        display: none;
+    }
+}

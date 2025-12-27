@@ -1,0 +1,17 @@
+{
+  "name": "workfinder-app-template",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "css:build": "postcss src/main.css -o main.css",
+    "css:watch": "postcss src/main.css -o main.css -w"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "postcss-import": "^16.1.1"
+  }
+}
