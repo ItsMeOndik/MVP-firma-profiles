@@ -8,4 +8,6 @@
 @import './base/index.css';
 @import './base/auth.css';
 
-@import './app-firm.css';
+@import './base/app-firm.css';
+
+@import './base/app-inner.css';
