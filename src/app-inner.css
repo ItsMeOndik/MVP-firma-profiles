@@ -1,0 +1,365 @@
+:root {
+  --primary: #f5b400;
+  --primary-dark: #e0a500;
+
+  --gray-100: #f7f7f7;
+  --gray-200: #eeeeee;
+  --gray-400: #9a9a9a;
+  --gray-600: #666;
+
+  --radius: 10px;
+}
+/* MAIN */
+.container-profile-brigada{
+  margin: 0;
+  padding: 0;
+  outline: none;
+  overflow: hidden;
+}
+.intro-profil-brigada h3{
+  margin-bottom: 10px;
+}
+/* FILTROVAT  */ 
+.btn-profile-brigada{
+  width: 100%;
+  background-color: white;
+  padding: 15px;
+  text-align: left;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.btn-profile-brigada i{
+    margin-right: 10px;
+}
+.btn-profile-brigada:hover{
+  background-color: var(--gray-100);
+}
+/* FILTRY */ 
+.filters-profile-brigada{
+  background-color: white;
+  padding: 20px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  border: none;
+  display: flex;
+  gap: 40px;
+  
+}
+.offer-profile-brigada{
+  background-color: white;
+  margin-top: 20px;
+  padding: 15px;
+  height: 180px;
+  border-radius: 12px;
+}
+.filters-profile-left{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+.filters-profile-left label{
+ font-size: 18px;
+ font-weight: 600;
+ color: #333;
+}
+.filters-profile-left select{
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  width: 180px;
+}
+
+.filters-profile-right{
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: 20px;
+  margin-bottom: 10px;
+  gap: 15px;
+}
+.filters-profile-right label{
+ font-size: 18px;
+ font-weight: 600;
+ color: #333;
+}
+.filters-profile-right select{
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  width: 180px;
+}
+.filters-profile-left select:hover, .filters-profile-right select:hover{
+ border: 1px solid var(--primary);
+}
+
+/* PROFILES*/ 
+
+.offer-profile-content{
+  display: flex;
+  align-items: center;
+  padding: 8px 7px;
+  gap: 10px;
+  cursor: pointer;
+}
+.profile-picture img{
+   width: 100px;
+   height: 100px;
+   border-radius: 50%;
+   object-fit: cover;
+   cursor: pointer;
+   margin-bottom: 30px;
+}
+.profile-content {
+  flex: 1;
+}
+.name-row{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.name-row h2{
+  font-size: 2.2rem;
+  margin: 0;
+}
+.name-row .age {
+  font-size: 13px;
+  color: #000;
+}
+.profile-location{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #666;
+  font-size: 14px;
+  margin: 3px 0 8px;
+  
+}
+.job-type{
+  display: flex;
+  align-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.type-yellow{
+  background-color: var(--primary);
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  width: 125px;
+  height: 25px;
+  text-align: center;
+  line-height: 25px;
+  color: #fff;
+  flex: 0 0 120px;
+  cursor: pointer;
+}
+.type-white{
+  background-color: #fff;
+  border: 1px gray solid;
+  border-radius: 8px;
+  width: 100px;
+  height: 25px;
+  text-align: center;
+  color: #000;
+  line-height: 25px;
+  flex: 0 0 120px;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+}
+.skills-row{
+  display: flex;
+  gap: 8px;
+}
+.tag-skill{
+  background-color: #fff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  max-width: 520px;
+  padding: 5px 20px;
+  background-color: rgba(224, 165, 0, .2);
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.profile-avalibility{
+  display: flex;
+  margin-bottom: 8px;
+}
+.avalibility{
+  font-size: 15px;
+  margin: 2px;
+}
+/* PROFILE-INFO */ 
+.profile-info--container{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-info--content{
+  display: flex;
+  background-color: white;
+  padding: 15px 15px;
+  border-radius: 9px;
+  gap: 18px;
+  
+}
+.profile-info--picture img{
+   width: 100px;
+   height: 100px;
+   border-radius: 50%;
+   object-fit: cover;
+   cursor: pointer;
+   margin-bottom: 30px;
+   
+}
+.profile-info--name{
+  font-size: 12px;
+  margin: 6px 10px;
+  width: 350px;
+}
+.profile-info--name h2{
+  font-size: 2rem;
+  color: #000;
+
+}
+.profile-info--name span{
+  font-size: 15px;
+}
+.city{
+  padding-left: 30px;
+}
+.link-brigada{
+  padding: 8px 15px;
+  background-color: var(--primary);
+  text-decoration: none;
+  width: 35%;
+  border-radius: 9px;
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+}
+.link-ask{
+  padding: 15px 20px;
+  font-size: 18px;
+  margin-top: 10px;
+  width: 60%;
+  border-radius: 9px;
+  background-color: rgba(224, 165, 0, .2);
+  text-align: center;
+  color: #f5b400;
+  font-weight: bold;
+}
+
+.profile-info--about, .profile-info--education{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 15px;
+  width: 100%;
+  height: 130px;
+  border-radius: 10px;
+}
+.profile-info--about h2, .profile-info--education h2, .profile-info--offer h2{
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+.profile-info--about p, .profile-info--education p{
+  font-size: 15px;
+}
+.profile-info-offer h3{
+  font-size: 18px;
+}
+.profile-info--education h3{
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+.profile-info--offer{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 18px;
+  width: 100%;
+  height: 300px;
+  border-radius: 10px;
+}
+.profile-info--offer h3{
+  margin-top: 8px;
+  font-size: 15px;
+}
+.profile-info--offer p, .profile-info--workskills p, .profile-info--target p{
+  font-size: 15px;
+  margin-top: 5px;
+}
+.profile-info-buttons{
+  display: flex;
+  gap: 10px;
+}
+.profile-info--buttons button{
+  border: 1px solid black;
+  padding: 8px 12px;
+  margin-right: 5px;
+  margin-top: 5px;
+  border-radius: 9px;
+}
+.profile-info--skills{
+   display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 18px;
+  width: 100%;
+  height: 89px;
+  border-radius: 10px;
+}
+.profile-info--skills h3, .profile-info--language h3, .profile-info--driving h3, .profile-info--workskills h3, .profile-info--target h3{
+  font-size: 18px;
+}
+.profile-info-skills--buttons button, .profile-info-driving--buttons button{
+  padding: 8px 12px;
+  margin-top: 5px;
+  font-weight: bold;
+  margin-right: 5px;
+  background-color: #f5b400;
+  color: #eeeeee;
+  border-radius: 10px;
+}
+.profile-info--language, .profile-info--driving, .profile-info--workskills, .profile-info--target{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 18px;
+  width: 100%;
+  height: 100px;
+  border-radius: 10px;
+}
+.profile-info--language button {
+  padding: 8px;
+  margin-top: 8px;
+  margin-right: 5px;
+  border: 1px solid black;
+  color: #000;
+  border-radius: 10px;
+}
+.profile-info--submit{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.profile-info--submit button{
+  padding: 10px 12px;
+  background-color: var(--primary);
+  color: white;
+  font-size: 18px;
+  margin-bottom: 5em;
+}

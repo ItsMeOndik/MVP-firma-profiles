@@ -10,4 +10,4 @@
 
 @import './base/app-firm.css';
 
-@import './base/app-inner.css';
+@import 'app-inner.css';
